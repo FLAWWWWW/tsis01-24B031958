@@ -1,0 +1,29 @@
+@startuml
+title Component diagram: personal website
+
+node "Visitor's browser" {
+  component "index.html\n(structure, data-section, data-testid)" as HTML
+  component "styles.css\n(palette, collage and comic style, responsive layout)" as CSS
+  component "script.js\n(rendering, language switching, scroll reveal)" as JS
+  component "translations.js\n(all text in kk, ru, en)" as TR
+  database "localStorage\n(language code only)" as LS
+}
+
+node "InfinityFree hosting (HTTPS)" as HOST
+cloud "Google Fonts (HTTPS)" as GF
+cloud "itch.io (external links)" as ITCH
+cloud "Telegram / email (external links)" as CONTACT
+
+HOST --> HTML : serves static files
+HOST --> CSS
+HOST --> JS
+HOST --> TR
+HTML ..> CSS : links
+HTML ..> JS : loads
+JS --> TR : reads strings
+JS --> LS : saves and reads language
+JS --> HTML : updates text, title, meta description, html lang
+CSS ..> GF : loads fonts
+HTML ..> ITCH : project links (new tab)
+HTML ..> CONTACT : contact links
+@enduml

@@ -1,1 +1,38 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch between Kazakh, Russian and English on every main page",high,1
+FR-02,FR,,"Switching language updates all visible text, the page title, the meta description and the html lang attribute",high,1
+FR-03,FR,,"The site remembers the selected language in the visitor's browser",medium,1
+FR-04,FR,,"The site shows an intro section with the owner's name and a short bio",high,1
+FR-05,FR,,"The site shows education: KBTU, major and previous school",high,1
+FR-06,FR,,"The site lists completed subjects with short accurate descriptions",high,1
+FR-07,FR,,"The site shows hobbies, achievements and extracurricular activities",medium,1
+FR-08,FR,,"The site links to two public projects on itch.io that open in a new tab",medium,1
+FR-09,FR,,"The site shows future study and career plans",medium,1
+FR-10,FR,,"The site shows public contact links (Telegram and email) and no phone number or home address",high,1
+FR-11,FR,,"The site shows a short privacy statement",high,1
+FR-12,FR,,"A top navigation lets the visitor jump to every section, using a menu button on mobile",high,1
+FR-13,FR,,"Decorative elements (stamps, comic bursts, signs) and labels use the selected language",high,2
+NFR-01,NFR,,"Responsiveness: the site works on desktop and mobile screens with no horizontal scrolling at 375 px width",high,1
+NFR-02,NFR,,"Usability: the language buttons are visible on every main page and any section is reachable within two clicks",high,1
+NFR-03,NFR,,"Accessibility: body text contrast at least 4.5:1, alt text on every image, keyboard navigation with visible focus, reduced motion respected",high,2
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents or private photos are published",high,1
+NFR-05,NFR,,"Security: HTTPS only with no http:// assets, no secrets in the repository, external links use rel=noopener noreferrer",high,1
+NFR-06,NFR,,"Performance: the home page loads in under 3 seconds on a normal mobile connection and the total page size stays under 3 MB",medium,2
+NFR-07,NFR,,"Maintainability: all text lives in translations.js, styles in styles.css and logic in script.js; README and AGENTS describe commands and conventions",medium,1
+NFR-08,NFR,,"Compatibility: the site works in the latest Chrome and in one other browser (Firefox or Edge)",medium,2
+US-01,US,FR-01,"As a visitor I want to read the site in my own language (Kazakh, Russian or English)",high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian and html lang is ru",high,1
+AC-02,AC,US-01,"Given the home page, When I select KZ, Then all visible text is Kazakh and html lang is kk",high,1
+AC-03,AC,US-01,"Given the home page, When I select EN, Then all visible text is English and html lang is en",high,1
+US-02,US,FR-03,"As a returning visitor I want the site to keep my language choice",medium,1
+AC-04,AC,US-02,"Given I selected KZ, When I reload the page, Then the site is still in Kazakh",medium,1
+US-03,US,FR-05,"As a classmate or recruiter I want to find the education and completed subjects quickly",high,1
+AC-05,AC,US-03,"Given the home page, When I click Education in the menu, Then I see KBTU, the major and the previous school in the selected language",high,1
+AC-06,AC,US-03,"Given the home page, When I click Subjects in the menu, Then I see every subject with its description in the selected language",high,1
+US-04,US,FR-12,"As a phone user I want to use the site comfortably on a small screen",high,1
+AC-07,AC,US-04,"Given a 375 px wide screen, When I scroll through the whole site, Then there is no horizontal scrolling and the menu and language buttons are reachable",high,1
+US-05,US,FR-10,"As a visitor I want to contact the owner without any private data being exposed",high,1
+AC-08,AC,US-05,"Given the contact section, When I read it, Then only the public Telegram link and email are shown and there is no phone number or home address",high,1
+AC-09,AC,US-05,"Given the privacy section, When I read it, Then it states that no personal data is collected and only the language choice is saved in the browser",high,2
+US-06,US,FR-08,"As a visitor I want to open the owner's game projects safely",medium,1
+AC-10,AC,US-06,"Given the projects section, When I click a project link, Then the itch.io page opens in a new tab over HTTPS",medium,1

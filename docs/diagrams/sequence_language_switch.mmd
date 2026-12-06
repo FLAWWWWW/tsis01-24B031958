@@ -1,0 +1,24 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Language buttons (KZ / RU / EN)
+    participant S as script.js
+    participant T as translations.js
+    participant P as Page (text, title, meta, html lang)
+    participant L as localStorage
+
+    Note over S,P: On first load
+    S->>L: read saved language
+    L-->>S: kk / ru / en, or nothing
+    S->>S: use saved language or the default
+    S->>T: get strings for the language
+    T-->>S: strings
+    S->>P: render all text, aria-labels, alt texts, title, meta description, html lang
+
+    Note over V,P: When the visitor switches language
+    V->>B: click KZ, RU or EN
+    B->>S: selected language code
+    S->>T: get strings for the language
+    T-->>S: strings
+    S->>P: re-render text, cards, stamps, title, meta description, html lang
+    S->>L: save language code
+    P-->>V: whole page shown in the selected language

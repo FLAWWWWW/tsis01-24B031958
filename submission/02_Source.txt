@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/[ADD GITHUB USERNAME]/tsis01-24B031958
+Vibe platform project: [ADD BOLT PROJECT URL]

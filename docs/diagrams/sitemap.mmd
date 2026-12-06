@@ -1,0 +1,27 @@
+flowchart TD
+    Home["Home page (single page)"]
+    Header["Header: back-to-top button, section menu, language buttons KZ / RU / EN"]
+    Intro["intro"]
+    Edu["education"]
+    Subj["subjects"]
+    Act["activities"]
+    Proj["projects"]
+    Plans["plans"]
+    Contact["contact"]
+    Priv["privacy"]
+    Itch1["itch.io: The Ticket to Reality (external, new tab)"]
+    Itch2["itch.io: Winter Mansion (external, new tab)"]
+    TG["Telegram / email (external)"]
+
+    Home --> Header
+    Home --> Intro --> Edu --> Subj --> Act --> Proj --> Plans --> Contact --> Priv
+    Header -. anchor links .-> Intro
+    Header -. anchor links .-> Edu
+    Header -. anchor links .-> Subj
+    Header -. anchor links .-> Act
+    Header -. anchor links .-> Proj
+    Header -. anchor links .-> Plans
+    Header -. anchor links .-> Contact
+    Proj --> Itch1
+    Proj --> Itch2
+    Contact --> TG

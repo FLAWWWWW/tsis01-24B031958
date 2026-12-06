@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Anastasia - future game developer. Punk zine edition." />
+    <title>ANASTASIA — Game Dev in Progress</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Oswald:wght@500;700&family=Roboto+Slab:wght@600;800&family=Rubik:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=Neucha&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="top-link" href="#top" data-i18n="nav.top" data-i18n-aria="aria.top" aria-label="Back to top">
+        <span class="top-link__arrow" aria-hidden="true">&uarr;</span>
+        <span class="top-link__text"></span>
+      </a>
+      <button class="menu-btn" type="button" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-btn__bars" aria-hidden="true"></span>
+        <span class="visually-hidden" data-i18n="menuLabel">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" data-i18n-aria="aria.nav" aria-label="Main">
+        <ul>
+          <li><a href="#intro" data-i18n="nav.intro"></a></li>
+          <li><a href="#education" data-i18n="nav.education"></a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects"></a></li>
+          <li><a href="#activities" data-i18n="nav.activities"></a></li>
+          <li><a href="#projects" data-i18n="nav.projects"></a></li>
+          <li><a href="#plans" data-i18n="nav.plans"></a></li>
+          <li><a href="#contact" data-i18n="nav.contact"></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="aria.lang" aria-label="Language">
+        <button type="button" data-testid="lang-kk" data-lang="kk">KZ</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="intro" class="hero" data-section="intro">
+        <div class="hero__shape" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <p class="hero__kicker" data-i18n="intro.kicker"></p>
+          <h1 class="hero__name ransom" data-i18n="intro.name"></h1>
+          <p class="hero__bio bubble" data-i18n="intro.bio"></p>
+        </div>
+      </section>
+
+      <section id="education" data-section="education" class="section reveal">
+        <svg class="bolt bolt--a" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M60 0 14 56h22L28 100l48-64H54z"/></svg>
+        <h2 class="section__title ransom" data-i18n="education.heading"></h2>
+        <div class="cards">
+          <article class="card panel v-captioned">
+            <h3 data-i18n="education.uniName"></h3>
+            <p data-i18n="education.uniDetail"></p>
+          </article>
+          <article class="card panel v-halftone">
+            <h3 data-i18n="education.schoolName"></h3>
+          </article>
+        </div>
+      </section>
+
+      <section id="subjects" data-section="subjects" class="section reveal">
+        <svg class="bolt bolt--b" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M60 0 14 56h22L28 100l48-64H54z"/></svg>
+        <h2 class="section__title ransom" data-i18n="subjects.heading"></h2>
+        <div class="cards cards--stack" data-i18n-list="subjects.items">
+          <article class="card panel" data-i18n-template>
+            <span class="burst-badge" aria-hidden="true"></span>
+            <h3 class="card__name"></h3>
+            <p class="card__quote"></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="activities" data-section="activities" class="section reveal">
+        <h2 class="section__title ransom" data-i18n="activities.heading"></h2>
+        <div class="cards cards--stack" data-i18n-list="activities.items">
+          <article class="card panel" data-i18n-template>
+            <span class="burst-badge" aria-hidden="true"></span>
+            <h3 class="card__name"></h3>
+            <p class="card__quote"></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" data-section="projects" class="section reveal">
+        <svg class="bolt bolt--c" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M60 0 14 56h22L28 100l48-64H54z"/></svg>
+        <h2 class="section__title ransom" data-i18n="projects.heading"></h2>
+        <div class="cards" data-i18n-list="projects.items">
+          <article class="card panel" data-i18n-template>
+            <span class="burst-badge" aria-hidden="true"></span>
+            <a class="btn card__link" target="_blank" rel="noopener noreferrer"></a>
+          </article>
+        </div>
+      </section>
+
+      <section id="plans" data-section="plans" class="section reveal">
+        <h2 class="section__title ransom" data-i18n="plans.heading"></h2>
+        <div class="cards" data-i18n-list="plans.items">
+          <article class="card panel" data-i18n-template>
+            <span class="burst-badge" aria-hidden="true"></span>
+            <h3 class="card__name"></h3>
+            <p class="card__quote"></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" data-section="contact" class="section reveal">
+        <h2 class="section__title ransom" data-i18n="contact.heading"></h2>
+        <div class="cards">
+          <a class="card panel v-bubble card--link" href="https://t.me/flawik" target="_blank" rel="noopener noreferrer">
+            <span class="burst-badge" data-i18n="bursts.2" aria-hidden="true"></span>
+            <h3 data-i18n="contact.telegram"></h3>
+          </a>
+          <a class="card panel v-captioned card--link" href="mailto:flawy.wheely@gmail.com">
+            <h3 data-i18n="contact.email"></h3>
+          </a>
+        </div>
+      </section>
+
+      <section id="privacy" data-section="privacy" class="section section--privacy reveal">
+        <h2 class="section__title ransom" data-i18n="privacy.heading"></h2>
+        <div class="card panel v-halftone privacy__body">
+          <p data-i18n="privacy.body"></p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
