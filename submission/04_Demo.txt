@@ -1,8 +1,9 @@
-URL: https://[ADD SUBDOMAIN].freedev.app
-Commit: v1.0
+URL: https://student-portfolio.free.nf/
+Commit: 7ff5ef8 (current repository HEAD; release tag v1.0 is not present in the supplied Git refs)
 Test credentials: not required
 Known limitations:
 - Free InfinityFree hosting has no uptime guarantee and may be slow or unavailable at times.
 - English and Kazakh texts were drafted with AI from my Russian text and reviewed by me; some Kazakh wording may still be imperfect.
 - Language switching and card rendering need JavaScript; the site is not designed to work with JavaScript disabled.
 - The site is a single page; there are no separate pages or URLs per language.
+- The public URL is listed in the project metadata, but live availability and the final deployed version still need to be confirmed as part of the deployment tests.

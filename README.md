@@ -4,25 +4,25 @@ A trilingual (Kazakh, Russian, English) personal portfolio website, built throug
 
 ## Student
 
-- Student ID: 24B031958
-- Full name: [ADD FULL NAME]
-- Group: Thu, 14 - 17
-- Vibe-coding platform: Bolt
+* Student ID: 24B031958
+* Full name: Anastasia Orlova
+* Group: Thu, 14 - 17
+* Vibe-coding platform: Bolt
 
 ## Links
 
-- Public website (HTTPS): [ADD URL AFTER DEPLOYMENT]
-- GitHub repository: https://github.com/[ADD GITHUB USERNAME]/tsis01-24B031958
-- Bolt project: [ADD BOLT PROJECT URL]
-- Release tag: `v1.0`
+* Public website (HTTPS): https://student-portfolio.free.nf/
+* GitHub repository: https://github.com/FLAWWWWW/tsis01-24B031958
+* Bolt project: https://bolt.new/p/73484153
+* Release tag: `v1.0`
 
 ## Scope
 
 In scope:
 
-- A static website (HTML, CSS, vanilla JavaScript) with eight content blocks: intro, education, subjects, activities, projects, plans, contact, privacy.
-- Three languages (`kk`, `ru`, `en`) with language buttons, `<html lang>` updates and all text in `translations.js`.
-- Responsive layout for desktop and mobile, hosted on InfinityFree with a free subdomain over HTTPS.
+* A static website (HTML, CSS, vanilla JavaScript) with eight content blocks: intro, education, subjects, activities, projects, plans, contact, privacy.
+* Three languages (`kk`, `ru`, `en`) with language buttons, `<html lang>` updates and all text in `translations.js`.
+* Responsive layout for desktop and mobile, hosted on InfinityFree with a free subdomain over HTTPS.
 
 Out of scope: login or authentication, backend or database, forms, analytics, custom domain, paid services. No phone number, home address, grades, documents or private photos are published.
 
@@ -49,31 +49,31 @@ git rev-parse v1.0
 
 The last command prints the 40-character commit SHA that goes into the submission form.
 
-Checks: the manual and automated tests are listed in `docs/tests.csv` and described in `docs/04_testing.md`.
+Checks: the manual and automated tests are listed in `docs/tests.csv` and described in `docs/04\\\_testing.md`.
 
 ## Acceptance criteria
 
 Full list with IDs in `docs/requirements.csv`. Summary:
 
-- AC-01 to AC-03: selecting RU, KZ or EN changes all visible text and sets `<html lang>` to `ru`, `kk` or `en`.
-- AC-04: the selected language is kept after a reload.
-- AC-05, AC-06: the menu leads to the education and subjects sections, shown in the selected language.
-- AC-07: at 375 px width there is no horizontal scrolling and the menu and language buttons are reachable.
-- AC-08: the contact section shows only the public Telegram link and email.
-- AC-09: the privacy section states that no personal data is collected and only the language choice is saved in the browser.
-- AC-10: project links open the itch.io pages in a new tab over HTTPS.
+* AC-01 to AC-03: selecting RU, KZ or EN changes all visible text and sets `<html lang>` to `ru`, `kk` or `en`.
+* AC-04: the selected language is kept after a reload.
+* AC-05, AC-06: the menu leads to the education and subjects sections, shown in the selected language.
+* AC-07: at 375 px width there is no horizontal scrolling and the menu and language buttons are reachable.
+* AC-08: the contact section shows only the public Telegram link and email.
+* AC-09: the privacy section states that no personal data is collected and only the language choice is saved in the browser.
+* AC-10: project links open the itch.io pages in a new tab over HTTPS.
 
 ## Conventions
 
-- Language buttons use `data-testid="lang-kk"`, `lang-ru`, `lang-en`; the mobile menu button uses `data-testid="menu"`.
-- Content blocks use `data-section` with the values intro, education, subjects, activities, projects, plans, contact, privacy.
-- All visible text, page titles, meta descriptions, aria-labels and alt texts live in `translations.js`; styles in `styles.css`; logic in `script.js`.
-- Files are UTF-8, pages declare `<meta charset="utf-8">` and a viewport tag, and every image has alt text.
-- Only HTTPS assets; no secrets, passwords or tokens in the repository or its history.
-- Documentation, commit messages and AI exchange files are written in English. Commits are small and meaningful.
-- Requirement IDs (FR, NFR, US, AC) stay stable across documents and tests.
-- Every reused font, icon or component is listed in `LICENSES.md`.
-- AI use is recorded honestly in `ai/exchange-NN.md`. Bolt generated and revised the site; Claude (Anthropic) was used for planning, documentation and review.
+* Language buttons use `data-testid="lang-kk"`, `lang-ru`, `lang-en`; the mobile menu button uses `data-testid="menu"`.
+* Content blocks use `data-section` with the values intro, education, subjects, activities, projects, plans, contact, privacy.
+* All visible text, page titles, meta descriptions, aria-labels and alt texts live in `translations.js`; styles in `styles.css`; logic in `script.js`.
+* Files are UTF-8, pages declare `<meta charset="utf-8">` and a viewport tag, and every image has alt text.
+* Only HTTPS assets; no secrets, passwords or tokens in the repository or its history.
+* Documentation, commit messages and AI exchange files are written in English. Commits are small and meaningful.
+* Requirement IDs (FR, NFR, US, AC) stay stable across documents and tests.
+* Every reused font, icon or component is listed in `LICENSES.md`.
+* AI use is recorded honestly in `ai/exchange-NN.md`. Bolt generated and revised the site; Claude (Anthropic) was used for planning, documentation and review.
 
 ## Repository map
 
@@ -88,6 +88,7 @@ tsis01-24B031958/
                      deployment, reflection, checkpoints, requirements.csv,
                      tests.csv, diagrams/ and evidence/
   ai/                exchange-01.md ... (AI prompts, responses and evaluation)
-  submission/        01_Report.pdf, 02_Source.txt, 03_AI_Evidence.pdf,
-                     04_Demo.txt, 05_presentation.pptx
+  submission/        01\\\_Report.pdf, 02\\\_Source.txt, 03\\\_AI\\\_Evidence.pdf,
+                     04\\\_Demo.txt, 05\\\_presentation.pptx
 ```
+
